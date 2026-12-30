@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "input.json": "f7db842b7c84ea0475e6b9dfcbd725f4c819944260c4c9cbf148ed8e8c3209e6",
+    "image.webp": "fd4da92160d25596ee7ebbb2d7af78a7fdc02f95b576b74504e72d76c5e5728a",
+    "features.npz": "1002906825c89aaadc00528ddb137ef61fdb9d19214b9f29368960300e4e4bf9",
+    "render_01.png": "6e9fb42c7ee0a890c34f92b11b603dc50996eafa23a9c27ab32a20d862d880c5",
+    "render_02.png": "9ee7f6a90647a8272dc5660635c5aa2d87dcc8a3a119cba6dd9be21e9ddb4f37",
+    "render_03.png": "54741b5aeab17e56cba845aa78dcafbbce02964c252fdae6b7c427dd2f29c3be",
+    "render_04.png": "033db0fc48a8133d4b9bb0e1e766fd8132a0be91fcd3352649ab6edd20a79579"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "sample_id": "frying_pan",
+  "image": "image.webp",
+  "renders": [
+    {
+      "path": "render_01.png",
+      "yaw_degrees": 90.0
+    },
+    {
+      "path": "render_02.png",
+      "yaw_degrees": 175.71428571428572
+    },
+    {
+      "path": "render_03.png",
+      "yaw_degrees": 261.42857142857144
+    },
+    {
+      "path": "render_04.png",
+      "yaw_degrees": 364.2857142857143
+    }
+  ],
+  "dimensions_m": [
+    0.528574,
+    0.31115,
+    0.039624
+  ],
+  "occupancy_ratio": 0.07743780544673559,
+  "overall_description": "A black frying pan with a long metal handle and parallel stripes inside",
+  "component_description": "Part of an overall black frying pan",
+  "detailed_component_description": "Black frying pan: The body is made of black-coated metal with embedded stripes; the metal has a long handle, which is connected to the body with rivets."
+}

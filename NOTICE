@@ -1,0 +1,14 @@
+MultiMaterialMass
+Copyright 2026 Honghao Liu
+
+Architecture and material rules originate from the author's multi-material
+mass-estimation research.
+
+The mass checkpoint was selected using validation error.
+Features, metadata, and four example product images derive from the
+Image2Mass Amazon product dataset. Example renders and descriptions are
+outputs of the author's preprocessing pipeline. The code license does not
+replace the underlying dataset and image terms.
+
+OpenAI CLIP ViT-B/32 is used for image and text encoding.
+CLIP weights and full training datasets are not bundled.

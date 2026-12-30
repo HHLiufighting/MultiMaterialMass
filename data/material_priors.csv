@@ -1,0 +1,34 @@
+material,low_kg_m3,high_kg_m3,mid_kg_m3,kind
+steel,7700.0,8050.0,7875.0,material
+cast iron,6800.0,7800.0,7300.0,material
+aluminum,2600.0,2800.0,2700.0,material
+copper,8800.0,9000.0,8900.0,material
+brass,8400.0,8700.0,8550.0,material
+bronze,7400.0,8900.0,8150.0,material
+zinc alloy,6500.0,7200.0,6850.0,material
+lead,11000.0,11400.0,11200.0,material
+titanium,4400.0,4600.0,4500.0,material
+metal,2500.0,8000.0,5250.0,material
+plastic,800.0,1500.0,1150.0,material
+rubber,900.0,1500.0,1200.0,material
+silicone,950.0,1350.0,1150.0,material
+wood,350.0,950.0,650.0,material
+glass,2200.0,2800.0,2500.0,material
+ceramic,1800.0,2600.0,2200.0,material
+leather,850.0,1200.0,1025.0,material
+fabric,100.0,600.0,350.0,material
+paper/cardboard,250.0,1000.0,625.0,material
+foam,20.0,350.0,185.0,material
+stone,2000.0,3000.0,2500.0,material
+concrete,1800.0,2500.0,2150.0,material
+plaster,700.0,1800.0,1250.0,material
+carbon fiber,1450.0,1900.0,1675.0,material
+fiberglass,1500.0,2100.0,1800.0,material
+wax,850.0,1000.0,925.0,material
+aqueous liquid,950.0,1150.0,1050.0,material
+oil,750.0,950.0,850.0,material
+cosmetic/soap,850.0,1300.0,1075.0,material
+food/organic content,450.0,1400.0,925.0,material
+printed circuit board,1600.0,2200.0,1900.0,component_proxy
+battery cell,1800.0,3500.0,2650.0,component_proxy
+permanent magnet,4800.0,7600.0,6200.0,material

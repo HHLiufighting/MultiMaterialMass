@@ -1,0 +1,415 @@
+[
+  {
+    "material": "steel",
+    "low_kg_m3": 7700.0,
+    "high_kg_m3": 8050.0,
+    "mid_kg_m3": 7875.0,
+    "kind": "material",
+    "aliases": [
+      "stainless(?:\\s+steel)?",
+      "carbon steel",
+      "\\bsteel\\b"
+    ]
+  },
+  {
+    "material": "cast iron",
+    "low_kg_m3": 6800.0,
+    "high_kg_m3": 7800.0,
+    "mid_kg_m3": 7300.0,
+    "kind": "material",
+    "aliases": [
+      "cast iron",
+      "wrought iron",
+      "\\biron\\b"
+    ]
+  },
+  {
+    "material": "aluminum",
+    "low_kg_m3": 2600.0,
+    "high_kg_m3": 2800.0,
+    "mid_kg_m3": 2700.0,
+    "kind": "material",
+    "aliases": [
+      "\\balumin(?:um|ium)\\b",
+      "aluminum alloy",
+      "aluminium alloy"
+    ]
+  },
+  {
+    "material": "copper",
+    "low_kg_m3": 8800.0,
+    "high_kg_m3": 9000.0,
+    "mid_kg_m3": 8900.0,
+    "kind": "material",
+    "aliases": [
+      "\\bcopper\\b",
+      "copper wire",
+      "copper winding"
+    ]
+  },
+  {
+    "material": "brass",
+    "low_kg_m3": 8400.0,
+    "high_kg_m3": 8700.0,
+    "mid_kg_m3": 8550.0,
+    "kind": "material",
+    "aliases": [
+      "\\bbrass\\b"
+    ]
+  },
+  {
+    "material": "bronze",
+    "low_kg_m3": 7400.0,
+    "high_kg_m3": 8900.0,
+    "mid_kg_m3": 8150.0,
+    "kind": "material",
+    "aliases": [
+      "\\bbronze\\b"
+    ]
+  },
+  {
+    "material": "zinc alloy",
+    "low_kg_m3": 6500.0,
+    "high_kg_m3": 7200.0,
+    "mid_kg_m3": 6850.0,
+    "kind": "material",
+    "aliases": [
+      "zinc alloy",
+      "die[ -]?cast zinc",
+      "\\bzinc\\b"
+    ]
+  },
+  {
+    "material": "lead",
+    "low_kg_m3": 11000.0,
+    "high_kg_m3": 11400.0,
+    "mid_kg_m3": 11200.0,
+    "kind": "material",
+    "aliases": [
+      "lead[ -]?acid",
+      "lead weight",
+      "made of lead"
+    ]
+  },
+  {
+    "material": "titanium",
+    "low_kg_m3": 4400.0,
+    "high_kg_m3": 4600.0,
+    "mid_kg_m3": 4500.0,
+    "kind": "material",
+    "aliases": [
+      "\\btitanium\\b"
+    ]
+  },
+  {
+    "material": "metal",
+    "low_kg_m3": 2500.0,
+    "high_kg_m3": 8000.0,
+    "mid_kg_m3": 5250.0,
+    "kind": "material",
+    "aliases": [
+      "\\bmetal(?:lic)?\\b",
+      "metal alloy"
+    ]
+  },
+  {
+    "material": "plastic",
+    "low_kg_m3": 800.0,
+    "high_kg_m3": 1500.0,
+    "mid_kg_m3": 1150.0,
+    "kind": "material",
+    "aliases": [
+      "\\bplastic\\b",
+      "\\bacrylic\\b",
+      "\\bresin\\b",
+      "plexiglass",
+      "polycarbonate",
+      "polyethylene",
+      "polypropylene",
+      "polystyrene",
+      "\\bABS\\b",
+      "\\bPVC\\b"
+    ]
+  },
+  {
+    "material": "rubber",
+    "low_kg_m3": 900.0,
+    "high_kg_m3": 1500.0,
+    "mid_kg_m3": 1200.0,
+    "kind": "material",
+    "aliases": [
+      "\\brubber\\b",
+      "elastomer"
+    ]
+  },
+  {
+    "material": "silicone",
+    "low_kg_m3": 950.0,
+    "high_kg_m3": 1350.0,
+    "mid_kg_m3": 1150.0,
+    "kind": "material",
+    "aliases": [
+      "\\bsilicone\\b"
+    ]
+  },
+  {
+    "material": "wood",
+    "low_kg_m3": 350.0,
+    "high_kg_m3": 950.0,
+    "mid_kg_m3": 650.0,
+    "kind": "material",
+    "aliases": [
+      "\\bwood(?:en)?\\b",
+      "hardwood",
+      "softwood",
+      "plywood",
+      "fiberboard",
+      "\\bMDF\\b",
+      "particle board",
+      "\\bbamboo\\b"
+    ]
+  },
+  {
+    "material": "glass",
+    "low_kg_m3": 2200.0,
+    "high_kg_m3": 2800.0,
+    "mid_kg_m3": 2500.0,
+    "kind": "material",
+    "aliases": [
+      "\\bglass\\b",
+      "tempered glass",
+      "crystal glass"
+    ]
+  },
+  {
+    "material": "ceramic",
+    "low_kg_m3": 1800.0,
+    "high_kg_m3": 2600.0,
+    "mid_kg_m3": 2200.0,
+    "kind": "material",
+    "aliases": [
+      "\\bceramic\\b",
+      "\\bporcelain\\b",
+      "earthenware",
+      "stoneware"
+    ]
+  },
+  {
+    "material": "leather",
+    "low_kg_m3": 850.0,
+    "high_kg_m3": 1200.0,
+    "mid_kg_m3": 1025.0,
+    "kind": "material",
+    "aliases": [
+      "\\bleather\\b",
+      "faux leather",
+      "\\bPU leather\\b"
+    ]
+  },
+  {
+    "material": "fabric",
+    "low_kg_m3": 100.0,
+    "high_kg_m3": 600.0,
+    "mid_kg_m3": 350.0,
+    "kind": "material",
+    "aliases": [
+      "\\bfabric\\b",
+      "\\bcloth\\b",
+      "\\btextile\\b",
+      "\\bcotton\\b",
+      "\\bpolyester\\b",
+      "\\bnylon\\b",
+      "\\bcanvas\\b",
+      "\\bfelt\\b",
+      "\\bwool\\b",
+      "\\bvelvet\\b"
+    ]
+  },
+  {
+    "material": "paper/cardboard",
+    "low_kg_m3": 250.0,
+    "high_kg_m3": 1000.0,
+    "mid_kg_m3": 625.0,
+    "kind": "material",
+    "aliases": [
+      "\\bpaper\\b",
+      "\\bcardboard\\b",
+      "\\bcarton\\b",
+      "paperboard"
+    ]
+  },
+  {
+    "material": "foam",
+    "low_kg_m3": 20.0,
+    "high_kg_m3": 350.0,
+    "mid_kg_m3": 185.0,
+    "kind": "material",
+    "aliases": [
+      "\\bfoam\\b",
+      "\\bsponge\\b",
+      "memory foam",
+      "polystyrene foam"
+    ]
+  },
+  {
+    "material": "stone",
+    "low_kg_m3": 2000.0,
+    "high_kg_m3": 3000.0,
+    "mid_kg_m3": 2500.0,
+    "kind": "material",
+    "aliases": [
+      "\\bstone\\b",
+      "\\bmarble\\b",
+      "\\bgranite\\b",
+      "\\bslate\\b"
+    ]
+  },
+  {
+    "material": "concrete",
+    "low_kg_m3": 1800.0,
+    "high_kg_m3": 2500.0,
+    "mid_kg_m3": 2150.0,
+    "kind": "material",
+    "aliases": [
+      "\\bconcrete\\b",
+      "\\bcement\\b"
+    ]
+  },
+  {
+    "material": "plaster",
+    "low_kg_m3": 700.0,
+    "high_kg_m3": 1800.0,
+    "mid_kg_m3": 1250.0,
+    "kind": "material",
+    "aliases": [
+      "\\bplaster\\b",
+      "\\bgypsum\\b"
+    ]
+  },
+  {
+    "material": "carbon fiber",
+    "low_kg_m3": 1450.0,
+    "high_kg_m3": 1900.0,
+    "mid_kg_m3": 1675.0,
+    "kind": "material",
+    "aliases": [
+      "carbon fiber",
+      "carbon fibre"
+    ]
+  },
+  {
+    "material": "fiberglass",
+    "low_kg_m3": 1500.0,
+    "high_kg_m3": 2100.0,
+    "mid_kg_m3": 1800.0,
+    "kind": "material",
+    "aliases": [
+      "\\bfiberglass\\b",
+      "glass fiber",
+      "glass fibre"
+    ]
+  },
+  {
+    "material": "wax",
+    "low_kg_m3": 850.0,
+    "high_kg_m3": 1000.0,
+    "mid_kg_m3": 925.0,
+    "kind": "material",
+    "aliases": [
+      "\\bwax\\b",
+      "paraffin"
+    ]
+  },
+  {
+    "material": "aqueous liquid",
+    "low_kg_m3": 950.0,
+    "high_kg_m3": 1150.0,
+    "mid_kg_m3": 1050.0,
+    "kind": "material",
+    "aliases": [
+      "\\bwater\\b",
+      "aqueous",
+      "water[ -]?based liquid"
+    ]
+  },
+  {
+    "material": "oil",
+    "low_kg_m3": 750.0,
+    "high_kg_m3": 950.0,
+    "mid_kg_m3": 850.0,
+    "kind": "material",
+    "aliases": [
+      "\\boil\\b",
+      "oil[ -]?based liquid"
+    ]
+  },
+  {
+    "material": "cosmetic/soap",
+    "low_kg_m3": 850.0,
+    "high_kg_m3": 1300.0,
+    "mid_kg_m3": 1075.0,
+    "kind": "material",
+    "aliases": [
+      "\\bsoap\\b",
+      "\\bshampoo\\b",
+      "\\blotion\\b",
+      "\\bcream\\b",
+      "\\bgel\\b",
+      "\\bcosmetic\\b"
+    ]
+  },
+  {
+    "material": "food/organic content",
+    "low_kg_m3": 450.0,
+    "high_kg_m3": 1400.0,
+    "mid_kg_m3": 925.0,
+    "kind": "material",
+    "aliases": [
+      "\\bfood\\b",
+      "\\bcandy\\b",
+      "\\bchocolate\\b",
+      "\\bgrain\\b",
+      "\\bseed\\b",
+      "\\bcoffee\\b",
+      "\\btea leaves\\b"
+    ]
+  },
+  {
+    "material": "printed circuit board",
+    "low_kg_m3": 1600.0,
+    "high_kg_m3": 2200.0,
+    "mid_kg_m3": 1900.0,
+    "kind": "component_proxy",
+    "aliases": [
+      "printed circuit board",
+      "circuit board",
+      "\\bPCB\\b",
+      "electronic board"
+    ]
+  },
+  {
+    "material": "battery cell",
+    "low_kg_m3": 1800.0,
+    "high_kg_m3": 3500.0,
+    "mid_kg_m3": 2650.0,
+    "kind": "component_proxy",
+    "aliases": [
+      "battery cell",
+      "lithium[ -]?ion",
+      "rechargeable battery",
+      "battery pack"
+    ]
+  },
+  {
+    "material": "permanent magnet",
+    "low_kg_m3": 4800.0,
+    "high_kg_m3": 7600.0,
+    "mid_kg_m3": 6200.0,
+    "kind": "material",
+    "aliases": [
+      "permanent magnet",
+      "\\bmagnet\\b",
+      "magnetic core"
+    ]
+  }
+]

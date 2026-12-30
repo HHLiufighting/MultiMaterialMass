@@ -1,0 +1,31 @@
+{
+  "sample_id": "ceramic_baking_dish",
+  "image": "image.webp",
+  "renders": [
+    {
+      "path": "render_01.png",
+      "yaw_degrees": 90.0
+    },
+    {
+      "path": "render_02.png",
+      "yaw_degrees": 175.71428571428572
+    },
+    {
+      "path": "render_03.png",
+      "yaw_degrees": 261.42857142857144
+    },
+    {
+      "path": "render_04.png",
+      "yaw_degrees": 364.2857142857143
+    }
+  ],
+  "dimensions_m": [
+    0.29972,
+    0.254,
+    0.09652
+  ],
+  "occupancy_ratio": 0.13766937040668492,
+  "overall_description": "A red square ceramic baking pan with off-white inner wall and integrated handle",
+  "component_description": "Divided into two parts: red body and white handle",
+  "detailed_component_description": "Red body: The main body is red square with off-white inner wall; White handle: The handle is white and embedded in the side wall in a corrugated shape."
+}

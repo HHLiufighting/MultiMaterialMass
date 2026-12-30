@@ -1,0 +1,31 @@
+{
+  "sample_id": "leather_wallet",
+  "image": "image.webp",
+  "renders": [
+    {
+      "path": "render_01.png",
+      "yaw_degrees": 90.0
+    },
+    {
+      "path": "render_02.png",
+      "yaw_degrees": 175.71428571428572
+    },
+    {
+      "path": "render_03.png",
+      "yaw_degrees": 261.42857142857144
+    },
+    {
+      "path": "render_04.png",
+      "yaw_degrees": 364.2857142857143
+    }
+  ],
+  "dimensions_m": [
+    0.13335,
+    0.13335,
+    0.038099999999999995
+  ],
+  "occupancy_ratio": 0.5425319533007039,
+  "overall_description": "Brown leather wallet with light brown edge stitching and a metal plaque in the lower right corner",
+  "component_description": "A part of a brown leather wallet.",
+  "detailed_component_description": "Brown leather wallet: The main body and surface are textured and made of leather; the stitching is wrapped along the edges and is light brown; the metal plate is embedded in the lower right corner with an embossed pattern."
+}

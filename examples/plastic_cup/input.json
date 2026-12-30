@@ -1,0 +1,31 @@
+{
+  "sample_id": "plastic_cup",
+  "image": "image.webp",
+  "renders": [
+    {
+      "path": "render_01.png",
+      "yaw_degrees": 90.0
+    },
+    {
+      "path": "render_02.png",
+      "yaw_degrees": 175.71428571428572
+    },
+    {
+      "path": "render_03.png",
+      "yaw_degrees": 261.42857142857144
+    },
+    {
+      "path": "render_04.png",
+      "yaw_degrees": 364.2857142857143
+    }
+  ],
+  "dimensions_m": [
+    0.1651,
+    0.1397,
+    0.1397
+  ],
+  "occupancy_ratio": 0.4985323014403285,
+  "overall_description": "A blue plastic cup with a black lid",
+  "component_description": "Divided into two parts: plastic cup body, handle and rubber lid",
+  "detailed_component_description": "Plastic cup body and handle: The cup body and handle are made of plastic; Rubber lid: Rubber is the lid and is embedded in the mouth of the cup. The lid has a buckle structure."
+}

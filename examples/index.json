@@ -1,0 +1,22 @@
+[
+  {
+    "example": "frying_pan",
+    "evaluation_id": "sample_0521",
+    "paper_panel": "Figure 7(e)"
+  },
+  {
+    "example": "plastic_cup",
+    "evaluation_id": "sample_0749",
+    "paper_panel": "Figure 7(b)"
+  },
+  {
+    "example": "leather_wallet",
+    "evaluation_id": "sample_1002",
+    "paper_panel": "Figure 7(d)"
+  },
+  {
+    "example": "ceramic_baking_dish",
+    "evaluation_id": "sample_0554",
+    "paper_panel": "Figure 7(f)"
+  }
+]

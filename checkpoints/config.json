@@ -1,0 +1,7 @@
+{
+  "feature_dim": 512,
+  "max_abs_delta": 4.0,
+  "max_materials": 5,
+  "model_type": "material_mixture_exp_delta",
+  "clip_model": "openai/clip-vit-base-patch32"
+}
